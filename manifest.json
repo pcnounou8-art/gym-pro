@@ -1,0 +1,16 @@
+{
+  "name": "Gym Pro",
+  "short_name": "Gym Pro",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#e63946",
+
+  "icons": [
+    {
+      <img src="images/icon.png" width="250">
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

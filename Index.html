@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gym Pro</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+
+
+<body>
+<div id="welcome">
+
+<h1>💪 Gym Pro</h1>
+
+<p>ابدأ رحلتك لبناء جسمك</p>
+
+<button onclick="startApp()">
+ابدأ التدريب
+</button>
+
+</div>
+
+<header>
+
+<h1>💪 Gym Pro</h1>
+
+<p>برنامج تدريب 5 أيام لزيادة العضلات</p>
+
+</header>
+<nav>
+
+<button onclick="goHome()">🏠 الرئيسية</button>
+
+<button onclick="goWorkout()">💪 التمرين</button>
+
+<button onclick="goFood()">🍗 التغذية</button>
+
+<button onclick="goProfile()">👤 الملف</button>
+
+</nav>
+
+
+<div class="profile">
+
+<h2>👤 ملف اللاعب</h2>
+<div class="level">
+
+<h2>🏆 مستوى اللاعب</h2>
+
+<select id="level">
+
+<option>مبتدئ</option>
+
+<option>متوسط</option>
+
+<option>محترف</option>
+
+</select>
+
+</div>
+
+
+
+<div class="progress">
+
+<h2>📈 سجل التقدم</h2>
+
+<button onclick="saveProgress()">
+حفظ تمرين اليوم
+</button>
+
+
+<p id="history"></p>
+
+</div>
+<input id="weight" type="number" placeholder="الوزن (كغ)">
+
+<input id="height" type="number" placeholder="الطول (سم)">
+
+<button onclick="calculate()">احسب BMI</button>
+
+<p id="result"></p>
+
+</div>
+
+
+
+
+<div class="days">
+
+<h2>🔥 برنامج التمرين</h2>
+
+
+<button onclick="showDay(1)">
+اليوم 1 صدر + ترايسبس
+</button>
+
+
+<button onclick="showDay(2)">
+اليوم 2 ظهر + بايسبس
+</button>
+
+
+<button onclick="showDay(3)">
+اليوم 3 أرجل
+</button>
+
+
+<button onclick="showDay(4)">
+اليوم 4 أكتاف
+</button>
+
+
+<button onclick="showDay(5)">
+اليوم 5 كامل الجسم
+</button>
+
+
+</div>
+
+
+
+
+<div id="content">
+
+<h2>
+اختر يوم التدريب
+</h2>
+
+</div>
+
+
+
+
+
+<div id="timer">
+
+
+<h2>⏱️ وقت الراحة</h2>
+
+<h1 id="time">
+60
+</h1>
+
+
+<button onclick="startTimer()">
+ابدأ الراحة
+</button>
+
+
+</div>
+
+
+
+
+
+<button onclick="finishWorkout()">
+
+✅ إنهاء تمرين اليوم
+
+</button>
+
+
+<p id="save"></p>
+
+
+
+
+
+<div class="food">
+
+
+<h2>🍗 التغذية</h2>
+
+
+<button onclick="showFood()">
+
+عرض خطة زيادة الوزن
+
+</button>
+
+
+<div id="foodPlan"></div>
+
+
+</div>
+
+
+
+
+<div class="calories">
+
+<h2>🔥 حساب السعرات والبروتين</h2>
+
+<input id="age" type="number" placeholder="العمر">
+
+<input id="goal" placeholder="الهدف (زيادة وزن)">
+
+
+<button onclick="calculateFood()">
+احسب الاحتياج
+</button>
+
+
+<p id="foodResult"></p>
+
+
+</div>
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
